@@ -1,0 +1,126 @@
+/* ---------- Reset & base ---------- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 60px 16px;
+  min-height: 100vh;
+}
+
+/* ---------- Container ---------- */
+.container {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 32px 28px;
+  height: fit-content;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+/* ---------- Form ---------- */
+#todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#todo-input:focus {
+  border-color: #4a90e2;
+}
+
+#todo-form button {
+  padding: 10px 20px;
+  font-size: 15px;
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#todo-form button:hover {
+  background: #357abd;
+}
+
+/* ---------- List ---------- */
+#todo-list {
+  list-style: none;
+}
+
+#todo-list li {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.15s;
+}
+
+#todo-list li:hover {
+  background: #f9f9f9;
+}
+
+#todo-list li .text {
+  flex: 1;
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+  user-select: none;
+}
+
+#todo-list li.completed .text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+#todo-list li .delete-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #ccc;
+  cursor: pointer;
+  padding: 0 4px;
+  transition: color 0.2s;
+}
+
+#todo-list li .delete-btn:hover {
+  color: #e25c5c;
+}
+
+/* ---------- Empty message ---------- */
+.empty-msg {
+  text-align: center;
+  color: #bbb;
+  font-size: 14px;
+  padding: 16px 0;
+}
+
+.empty-msg.hidden {
+  display: none;
+}
